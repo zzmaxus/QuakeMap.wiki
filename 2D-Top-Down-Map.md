@@ -1,1 +1,1 @@
-(Placeholder Text)
+![](https://i.imgur.com/vRpJe13.jpg)
