@@ -18,3 +18,21 @@ Finished the Greybox for my map. I modified the level a bit, will be updating th
 ***
 Below is a link to a video showcasing my map's Greybox.
  [![YouTube thumbnail](https://yt-embed.herokuapp.com/embed?v=u8TD41-kcD4)](https://youtu.be/u8TD41-kcD4)
+
+***
+### 2020/10/25 Playtesting
+***
+ [![Data Visualization](https://imgur.com/yn2NPeU)](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjdq9oWnDTQNLidjUUo-JdQxURjQ4MUsxOFcwRTNETDhDUFRNUjFFTDlWQS4u&AnalyzerToken=HI29wasf8C0uIEc9o1teJyNkUXC3dunz)
+The playtesting form asks about things such as: how quickly they were able to find other players, how easy it was to learn the map layout, and the quality of the placement of pickups, among other things. Many responses were about the lack of pickups in the map, and how the center room of the map felt empty. I myself felt how the center of the map felt empty. I also feel as though the hallways in the map are a little too big.
+
+***
+### 2020/10/25 Map change based on feedback
+***
+I added pickups throughout the map, weapons in each of the corner rooms. To help the center and basement rooms feel more interactive in specific, I placed the ammo specifically there, to somewhat make players feel more motivated to visit the rooms.
+[Imgur](https://imgur.com/IQKBltS)
+
+***
+### 2020/10/25 Architectural change
+***
+I noticed that the bridge felt very bad due to the size of the steps, so I lowered each step to make it so the players can walk up and down without having to jump up each individual step. It just makes the map feel better to play on in general.
+[Imgur](https://imgur.com/gNn1YNz)
