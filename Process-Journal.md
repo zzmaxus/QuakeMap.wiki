@@ -40,7 +40,7 @@ I noticed that the bridge felt very bad due to the size of the steps, so I lower
 ***
 ### 2020/11/1 2nd Playtest Changes
 ***
- [!Data Visualization](https://imgur.com/tXjYTB6)(https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjdq9oWnDTQNLidjUUo-JdQxUMVFVMDk0UlNMM0lIUTFEWlNJTUhUMTFXOC4u&AnalyzerToken=MDiGFEueCozRfKBCQ5kxetvLe9gdKUVm)
+ [![Data Visualization]((https://imgur.com/tXjYTB6))](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjdq9oWnDTQNLidjUUo-JdQxUMVFVMDk0UlNMM0lIUTFEWlNJTUhUMTFXOC4u&AnalyzerToken=MDiGFEueCozRfKBCQ5kxetvLe9gdKUVm)
 To help hallways not feel so long, I added raised walkways to the hallways that lead to the center room. 
 ***
 ### 2020/11/1 Recently Textured and Lit Area
