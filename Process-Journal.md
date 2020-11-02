@@ -46,7 +46,7 @@ To help hallways not feel so long, I'll add raised walkways to the hallways that
 ***
 ### 2020/11/1 Recently Textured and Lit Area
 ***
-I recently textured and lit part of the staircase that I'd constructed: ![Staircase Textured and Lit](https://imgur.com/IVobWtu)
+I recently textured and lit part of the staircase that I'd constructed: [![Staircase Textured and Lit](https://imgur.com/IVobWtu)]
 
 I thought it was interesting to turn the edges the color of the walls, to help show what is intended to be able to walk straight up, and what isn't.
 ***
