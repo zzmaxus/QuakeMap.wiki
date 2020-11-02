@@ -41,11 +41,16 @@ I noticed that the bridge felt very bad due to the size of the steps, so I lower
 ### 2020/11/1 2nd Playtest Changes
 ***
  [![Data Visualization]((https://imgur.com/tXjYTB6))](https://forms.office.com/Pages/AnalysisPage.aspx?id=iPI-JJl3_E6v9f3k4_HJjdq9oWnDTQNLidjUUo-JdQxUMVFVMDk0UlNMM0lIUTFEWlNJTUhUMTFXOC4u&AnalyzerToken=MDiGFEueCozRfKBCQ5kxetvLe9gdKUVm)
-To help hallways not feel so long, I added raised walkways to the hallways that lead to the center room. 
+The data was interesting. My first version of the map, I'd forgotten to include any pickups so it was pretty boring. This time, there were actually pickups and my feedback this time showed that they were good additions.
+To help hallways not feel so long, I'll add raised walkways to the hallways that lead to the center room. 
 ***
 ### 2020/11/1 Recently Textured and Lit Area
 ***
+I recently textured and lit part of the staircase that I'd constructed: ![Staircase Textured and Lit](https://imgur.com/IVobWtu)
 
+I thought it was interesting to turn the edges the color of the walls, to help show what is intended to be able to walk straight up, and what isn't.
 ***
 ### 2020/11/1 Video Walkthrough
 ***
+Hi, I created a video walkthrough of my map, please enjoy, and thank you for following my process journal through the creation of this map. It means a lot. Thank you!
+[Click here to go to video!](https://youtu.be/JItv5pKv7e4)
